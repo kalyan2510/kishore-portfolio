@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kishore N — Front-End Developer &amp; CS Student</title>
+  <meta name="description" content="Portfolio of Kishore N, B.E. Computer Science & Engineering student at Mailam Engineering College — front-end development, Python, Java and IoT.">
+  <meta name="author" content="Kishore N">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kishore N — Front-End Developer &amp; CS Student">
+  <meta property="og:description" content="B.E. Computer Science & Engineering student passionate about building web experiences and learning modern technologies.">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Favicon: inline SVG monogram (no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2216%22%20fill=%22%230b1220%22/%3E%3Ctext%20x=%2232%22%20y=%2243%22%20font-family=%22Arial%22%20font-size=%2230%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%2338bdf8%22%3EKN%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== SVG ICON SPRITE (shared icon set) ===== -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.98 3.23 9.2 7.7 10.7.56.1.76-.24.76-.54v-1.9c-3.13.68-3.79-1.5-3.79-1.5-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 2.8-.38c.95 0 1.91.13 2.8.38 2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.29-5.15 5.56.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54 4.47-1.5 7.7-5.72 7.7-10.7C23.25 5.48 18.27.5 12 .5Z"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13Zm1.78 13.02H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2.5"/>
+      <path d="m2.5 7 9.5 6 9.5-6"/>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <rect x="2" y="3" width="20" height="14" rx="2.5"/>
+      <path d="M8 21h8M12 17v4M9 8.5 7 10.5l2 2M15 8.5l2 2-2 2"/>
+    </symbol>
+    <symbol id="icon-terminal" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2.5"/>
+      <path d="m6.5 9 3 3-3 3M13 15h4.5"/>
+    </symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+      <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+      <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+    </symbol>
+    <symbol id="icon-parking" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="4"/>
+      <path d="M9.5 17V7h4a3.5 3.5 0 0 1 0 7h-4"/>
+    </symbol>
+    <symbol id="icon-id-card" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="3"/>
+      <circle cx="9" cy="10" r="2.5"/>
+      <path d="M5.5 17a4 4 0 0 1 7 0M15 9h4M15 13h4"/>
+    </symbol>
+    <symbol id="icon-award" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="5"/>
+      <path d="m8.5 12.5-1.5 8.5 5-3 5 3-1.5-8.5"/>
+    </symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24">
+      <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+      <path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"/>
+    </symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="m20 6-11 11-5-5"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24">
+      <path d="m22 9-10-5L2 9l10 5 10-5Z"/>
+      <path d="M6 11.5V17c0 1.5 3 3 6 3s6-1.5 6-3v-5.5M22 9v5"/>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24">
+      <path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/>
+      <path d="M19 15.5 19.8 18l2.5.8-2.5.8L19 22l-.8-2.4-2.5-.8 2.5-.8.8-2.5Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== FIXED BACKGROUND LAYERS ===== -->
+ <div class="page-bg">
+    <div class="page-bg__image"></div>
+    <div class="page-bg__overlay"></div>
+</div>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Kishore N — back to top">
+        Kishore<span class="logo__accent">.N</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#education">Education</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#certifications">Certifications</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge reveal">
+            <span class="badge__dot" aria-hidden="true"></span>
+            <span aria-hidden="true">👋</span> Open to Opportunities
+          </p>
+
+          <h1 class="hero__title reveal" id="hero-title">
+            Hi, I'm <span class="gradient-text">Kishore N</span>
+          </h1>
+
+          <p class="hero__role reveal">
+            <span class="hero__role-glyph" aria-hidden="true">&gt;_</span>
+            <span class="hero__role-text" id="typing-text" aria-hidden="true">Front-End Developer</span>
+            <span class="caret" aria-hidden="true"></span>
+            <span class="sr-only">Roles: Front-End Developer, Python Programmer, Java Developer, IoT Enthusiast, CS Student.</span>
+          </p>
+
+          <p class="hero__description reveal">
+            B.E. Computer Science &amp; Engineering student at Mailam Engineering College,
+            passionate about building web experiences and learning modern technologies.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#projects">
+              View My Work
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">
+              Get In Touch
+              <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+            </a>
+          </div>
+
+          <div class="hero__socials reveal">
+            <span class="hero__socials-label">Find me on</span>
+            <div class="social-row">
+              <a class="social-btn" href="https://www.linkedin.com/in/kishore-n-930705299" target="_blank" rel="noopener noreferrer" aria-label="Kishore N on LinkedIn (opens in a new tab)">
+                <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+              </a>
+              <a class="social-btn" href="https://github.com/kishore-n" target="_blank" rel="noopener noreferrer" aria-label="Kishore N on GitHub (opens in a new tab)">
+                <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+              </a>
+              <a class="social-btn" href="mailto:beastboyk47@gmail.com" aria-label="Email Kishore N">
+                <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+              </a>
+            </div>
+          </div>
+
+          <p class="hero__location reveal">
+            <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+            Marakkanam, Tamil Nadu, India
+          </p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile">
+            <span class="profile__ring" aria-hidden="true"></span>
+            <span class="profile__glow" aria-hidden="true"></span>
+
+            <div class="profile__photo">
+              <!-- Local photo: assets/images/my-photo.png.
+                   If the file is absent, the KN initials fallback below stays visible. -->
+              <div class="profile__fallback" id="profile-fallback" aria-hidden="true">KN</div>
+              <img class="profile__img" id="profile-image"
+                   src="assets/images/my-photo.png"
+                   alt="Kishore N"
+                   width="553" height="800"
+                   decoding="async">
+            </div>
+
+            <span class="orbit-chip orbit-chip--1"><span class="orbit-chip__dot"></span>Python</span>
+            <span class="orbit-chip orbit-chip--2"><span class="orbit-chip__dot"></span>Java</span>
+            <span class="orbit-chip orbit-chip--3"><span class="orbit-chip__dot"></span>HTML &amp; CSS</span>
+          </div>
+
+          <p class="hero__status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for internships
+          </p>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to the About section">
+        <span class="scroll-hint__mouse" aria-hidden="true"></span>
+        Scroll to explore
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><span>01</span> About</p>
+          <h2 class="section-title" id="about-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-lead">A little about who I am and what drives me.</p>
+        </header>
+
+        <div class="about__grid">
+          <div class="glass-card about-card reveal">
+            <span class="about-card__quote" aria-hidden="true">&ldquo;</span>
+            <p class="about-card__text">
+              I'm a Computer Science undergraduate who loves turning ideas into working products.
+              I enjoy collaborating with teams, solving problems, and continuously learning new
+              technologies. As the coordinator of Visualvista, a college-level technical event,
+              I've developed strong leadership and organizational skills alongside my technical growth.
+            </p>
+
+            <ul class="about-facts">
+              <li class="about-facts__item">
+                <span class="about-facts__label">Degree</span>
+                <span class="about-facts__value">B.E. Computer Science &amp; Engineering</span>
+              </li>
+              <li class="about-facts__item">
+                <span class="about-facts__label">College</span>
+                <span class="about-facts__value">Mailam Engineering College</span>
+              </li>
+              <li class="about-facts__item">
+                <span class="about-facts__label">Based in</span>
+                <span class="about-facts__value">Marakkanam, Tamil Nadu, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Update the values below (data-count + visible text) to keep stats current. -->
+          <div class="stats-grid">
+            <div class="stat-card reveal">
+              <span class="stat-card__value" data-count="2" data-suffix="+">2+</span>
+              <span class="stat-card__label">Projects Built</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-card__value" data-count="4" data-suffix="">4</span>
+              <span class="stat-card__label">Languages</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-card__value" data-count="2" data-suffix="">2</span>
+              <span class="stat-card__label">Certified Courses</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-card__value" data-count="1" data-suffix="">1</span>
+              <span class="stat-card__label">Event Led</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><span>02</span> Education</p>
+          <h2 class="section-title" id="education-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-lead">The academic journey that shaped my technical foundation.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="glass-card timeline__card">
+              <div class="timeline__meta">
+                <span class="pill pill--accent">2023 – Present</span>
+                <span class="pill">B.E.</span>
+              </div>
+              <h3 class="timeline__title">B.E. Computer Science &amp; Engineering</h3>
+              <p class="timeline__org">
+                <svg class="icon" aria-hidden="true"><use href="#icon-cap"></use></svg>
+                Mailam Engineering College
+              </p>
+              <p class="timeline__text">
+                Currently pursuing my bachelor's degree with focus on programming,
+                databases and emerging technologies.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="glass-card timeline__card">
+              <div class="timeline__meta">
+                <span class="pill pill--accent">2021 – 2022</span>
+                <span class="pill pill--score">75%</span>
+              </div>
+              <h3 class="timeline__title">HSC — State Board</h3>
+              <p class="timeline__org">
+                <svg class="icon" aria-hidden="true"><use href="#icon-cap"></use></svg>
+                J.M.J. Matric Hr. Sec. School, Marakkanam
+              </p>
+              <p class="timeline__text">Higher Secondary Education.</p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="glass-card timeline__card">
+              <div class="timeline__meta">
+                <span class="pill">SSLC</span>
+                <span class="pill">State Board</span>
+              </div>
+              <h3 class="timeline__title">SSLC — State Board</h3>
+              <p class="timeline__org">
+                <svg class="icon" aria-hidden="true"><use href="#icon-cap"></use></svg>
+                J.M.J. Matric Hr. Sec. School, Marakkanam
+              </p>
+              <p class="timeline__text">Secondary School Leaving Certificate.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><span>03</span> Skills</p>
+          <h2 class="section-title" id="skills-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-lead">The tools and technologies I work with.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal" style="--accent: var(--blue);">
+            <div class="skill-card__head">
+              <span class="skill-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
+              </span>
+              <span class="skill-card__index">01</span>
+            </div>
+            <h3 class="skill-card__title">Front-End</h3>
+            <p class="skill-card__text">Building clean, responsive interfaces for the web.</p>
+            <ul class="tag-list" aria-label="Front-end skills">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">Responsive Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal" style="--accent: var(--purple);">
+            <div class="skill-card__head">
+              <span class="skill-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-terminal"></use></svg>
+              </span>
+              <span class="skill-card__index">02</span>
+            </div>
+            <h3 class="skill-card__title">Programming Languages</h3>
+            <p class="skill-card__text">Writing logic and solving problems with code.</p>
+            <ul class="tag-list" aria-label="Programming languages">
+              <li class="tag">Java</li>
+              <li class="tag">Python</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal" style="--accent: var(--teal);">
+            <div class="skill-card__head">
+              <span class="skill-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg>
+              </span>
+              <span class="skill-card__index">03</span>
+            </div>
+            <h3 class="skill-card__title">Database &amp; Tools</h3>
+            <p class="skill-card__text">Storing, connecting and shipping real projects.</p>
+            <ul class="tag-list" aria-label="Database and tools">
+              <li class="tag">MongoDB</li>
+              <li class="tag">IoT</li>
+              <li class="tag">Git</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><span>04</span> Projects</p>
+          <h2 class="section-title" id="projects-title">Things I've <span class="gradient-text">Built</span></h2>
+          <p class="section-lead">Practical projects where I applied programming and database skills.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal" data-tilt>
+            <div class="project-card__glare" aria-hidden="true"></div>
+            <div class="project-card__inner">
+              <div class="project-card__top">
+                <span class="project-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-parking"></use></svg>
+                </span>
+                <span class="project-card__index">01</span>
+              </div>
+              <h3 class="project-card__title">Vehicle Parking Management System</h3>
+              <p class="project-card__text">
+                Developed a system to manage vehicle parking efficiently using programming logic
+                and database management — reducing manual tracking and improving space utilization.
+              </p>
+              <ul class="tag-list project-card__tags" aria-label="Technologies used">
+                <li class="tag">Java / Python</li>
+                <li class="tag">Database</li>
+                <li class="tag">Logic Design</li>
+              </ul>
+              <div class="project-card__footer">
+                <span class="project-card__label">Academic Project</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-tilt>
+            <div class="project-card__glare" aria-hidden="true"></div>
+            <div class="project-card__inner">
+              <div class="project-card__top">
+                <span class="project-card__icon">
+                  <svg class="icon" aria-hidden="true"><use href="#icon-id-card"></use></svg>
+                </span>
+                <span class="project-card__index">02</span>
+              </div>
+              <h3 class="project-card__title">Staff Register</h3>
+              <p class="project-card__text">
+                A staff management application that stores and identifies staff details using a
+                unique ID — reducing manual work and making information retrieval faster and more reliable.
+              </p>
+              <ul class="tag-list project-card__tags" aria-label="Technologies used">
+                <li class="tag">Database</li>
+                <li class="tag">CRUD</li>
+                <li class="tag">Automation</li>
+              </ul>
+              <div class="project-card__footer">
+                <span class="project-card__label">Academic Project</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker"><span>05</span> Certifications</p>
+          <h2 class="section-title" id="certifications-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-lead">Courses completed, milestones reached and strengths I bring.</p>
+        </header>
+
+        <div class="certs-grid">
+          <article class="cert-card glass-card reveal">
+            <div class="cert-card__head">
+              <span class="cert-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
+              </span>
+              <h3 class="cert-card__title">Certified Courses</h3>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                Internet of Things (IoT)
+              </li>
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                MongoDB
+              </li>
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                IBM Skill Build — Getting Started with AI
+              </li>
+            </ul>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-card__head">
+              <span class="cert-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+              </span>
+              <h3 class="cert-card__title">Achievements</h3>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                Coordinator of Visualvista — college-level technical event
+              </li>
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                IBM Skill Build AI certification
+              </li>
+            </ul>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-card__head">
+              <span class="cert-card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg>
+              </span>
+              <h3 class="cert-card__title">Soft Skills</h3>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                Teamwork &amp; Collaboration
+              </li>
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                Problem Solving
+              </li>
+              <li class="cert-list__item">
+                <svg class="icon cert-list__check" aria-hidden="true"><use href="#icon-check"></use></svg>
+                Adaptability
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="section-kicker"><span>06</span> Contact</p>
+          <h2 class="section-title" id="contact-title">Let's Work Together <span aria-hidden="true">🤝</span></h2>
+          <p class="section-lead">Open to internships, entry-level opportunities and collaborations.</p>
+        </header>
+
+        <div class="contact-grid">
+          <a class="contact-card glass-card reveal" href="mailto:beastboyk47@gmail.com">
+            <span class="contact-card__icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">beastboyk47@gmail.com</span>
+            </span>
+            <svg class="icon contact-card__arrow" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+          </a>
+
+          <a class="contact-card glass-card reveal" href="tel:+918015869249">
+            <span class="contact-card__icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">Phone</span>
+              <span class="contact-card__value">+91 80158 69249</span>
+            </span>
+            <svg class="icon contact-card__arrow" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+          </a>
+
+          <a class="contact-card glass-card reveal" href="https://linkedin.com/in/kishore-n-930705299" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">in/kishore-n</span>
+            </span>
+            <svg class="icon contact-card__arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
+          </a>
+
+          <a class="contact-card glass-card reveal" href="https://github.com/kishore-n" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+            </span>
+            <span class="contact-card__body">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/kishore-n</span>
+            </span>
+            <svg class="icon contact-card__arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
+          </a>
+        </div>
+
+        <p class="contact-note reveal">
+          <svg class="icon" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+          Prefer email? I usually reply within a day.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo logo--footer" href="#home" aria-label="Kishore N — back to top">
+          Kishore<span class="logo__accent">.N</span>
+        </a>
+        <p class="footer__copy">© 2026 Kishore N · Marakkanam, Tamil Nadu, India</p>
+      </div>
+
+      <div class="footer__actions">
+        <div class="social-row">
+          <a class="social-btn social-btn--sm" href="linkedin.com/in/kishore-n-930705299" target="_blank" rel="noopener noreferrer" aria-label="Kishore N on LinkedIn (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+          </a>
+          <a class="social-btn social-btn--sm" href="https://github.com/kishore-n" target="_blank" rel="noopener noreferrer" aria-label="Kishore N on GitHub (opens in a new tab)">
+            <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+          </a>
+          <a class="social-btn social-btn--sm" href="mailto:beastboyk47@gmail.com" aria-label="Email Kishore N">
+            <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+          </a>
+        </div>
+        <a class="footer__top-link" href="#home">
+          Back to top
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top button -->
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
